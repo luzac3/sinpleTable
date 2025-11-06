@@ -1,0 +1,25 @@
+@using offlineMeeting.Models.Entity.Quiz
+@model offlineMeeting.Models.ViewModel.QuizViewModel
+
+@{
+    var path = Context.Request.Path.ToString();
+    <div class="answer">
+        <div>
+            <div>
+                <a href="@(Model.AnswerEntity?.Image)" class="quiz_image_wrapper js-smartPhoto" data-caption="test" data-id="test" data-group="quiz">
+                    <img src="@(Model.AnswerEntity?.Image)" class="quiz_image" />
+                </a>
+            </div>
+        </div>
+        <div>
+            <p>@(Model.AnswerEntity?.UserName)</p>
+            <input type="text" class="user_cd nodisplay" />
+            <p class="show">
+                <input type="number" class="point" min="0" max="@(Model.AnswerEntity?.MaxPoint)" value="@(Model.AnswerEntity?.Point)" />
+                <span>点</span>
+            </p>
+            <p>@(Model.AnswerEntity?.AnswerTime)</p>
+        </div>
+        <input type="text" class="answer_id nodisplay" value="@(Model.AnswerEntity?.ResultId)" />
+    </div>
+}

@@ -1,0 +1,19 @@
+@using offlineMeeting.Models.Entity.Quiz
+@model offlineMeeting.Models.ViewModel.QuizViewModel
+
+@{
+    @if (Model.QuizEntity != null)
+    {
+        <p>番号：@(Model.QuizEntity?.ResultId)</p>
+        <input id="quiz_id" type="text" class="nodisplay" value="@(Model.QuizEntity?.ResultId)" />
+        <p>@(Model.QuizEntity?.Quiz)</p>
+        @if (@Model.QuizEntity?.QuizImage != "")
+        {
+            <div>
+                <a href="@(Model.QuizEntity?.QuizImage)" class="quiz_image_wrapper js-smartPhoto" data-caption="test" data-id="test" data-group="quiz">
+                    <img src="@(Model.QuizEntity?.QuizImage)" class="quiz_image" />
+                </a>
+            </div>
+        }
+    }
+}

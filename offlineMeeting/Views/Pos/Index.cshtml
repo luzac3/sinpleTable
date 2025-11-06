@@ -1,0 +1,17 @@
+@{
+    ViewData["Title"] = "Pos";
+}
+@section Scripts {
+    <script src="~/js/dist/Pos.js" defer></script>
+    <link rel="stylesheet" href="~/css/Pos/Index.css" asp-append-version="true" />
+}
+
+<div class="text-center">
+    <div class="index_menu">
+        <p><a class="nav-link text-dark dot" asp-area="" asp-controller="Pos" asp-action="Extra">トクベツ</a></p>
+        <p><a class="nav-link text-dark dot" asp-area="" asp-controller="Pos" asp-action="Food">ショクジ</a></p>
+        <p><a class="nav-link text-dark dot" asp-area="" asp-controller="Pos" asp-action="Alcohol">オサケ</a></p>
+        <p><a class="nav-link text-dark dot" asp-area="" asp-controller="Pos" asp-action="OrderList">オーダーカクニン</a></p>
+        <p><a class="nav-link text-dark dot" asp-area="" asp-controller="Pos" asp-action="OrderHistory">リレキ</a></p>
+    </div>
+</div>

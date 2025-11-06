@@ -1,0 +1,14 @@
+@model offlineMeeting.Models.ViewModel.CoinsViewModel;
+
+@{
+    ViewData["Title"] = "Coins";
+}
+@section Scripts {
+    <script src="~/js/dist/Coins.js" defer></script>
+    <script src="https://www.paypal.com/sdk/js?client-id=@(Model.ClientId)&currency=JPY"></script>
+    <link rel="stylesheet" href="~/css/Coins/Index.css" asp-append-version="true" />
+}
+<div class="index_menu">
+    <p><a class="nav-link text-dark dot" asp-area="" asp-controller="Coins" asp-action="Buy">コウニュウ</a></p>
+    <p><a class="nav-link text-dark dot" asp-area="" asp-controller="Coins" asp-action="Give">ジョウト</a></p>
+</div>
